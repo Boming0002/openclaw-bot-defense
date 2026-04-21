@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Secrets (defense in depth — should never be in this docs repo anyway)
+secrets.json
+*.token
+.env
